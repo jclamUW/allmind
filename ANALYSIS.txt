@@ -4516,3 +4516,21 @@ Symbol:                               XRP/CAD (4h)
 Current analysis:                     HOLD
 Next entry/exit:                      (1.15118 - 1.34032) --> 1.56021 (53.886% chance of price increase)
 Average historic expected returns:    0.494%
+
+========== 12-20-2026 10:42:15 ==========
+Symbol:                               BTC/USD (4h)
+Current analysis:                     HOLD
+Next entry/exit:                      (46524.0 - 51077.8) --> 61457.4 (79.695% chance of price increase)
+Average historic expected returns:    2.146%
+
+========== 12-20-2026 10:45:38 ==========
+Symbol:                               ETH/USD (4h)
+Current analysis:                     HOLD
+Next entry/exit:                      (1550.11 - 1661.5) --> 2105.22 (52.4% chance of price increase)
+Average historic expected returns:    -0.324%
+
+========== 12-20-2026 10:48:56 ==========
+Symbol:                               XRP/CAD (4h)
+Current analysis:                     HOLD
+Next entry/exit:                      (1.13504 - 1.27467) --> 1.46931 (71.551% chance of price increase)
+Average historic expected returns:    2.885%
